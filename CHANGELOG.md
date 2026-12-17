@@ -1,6 +1,13 @@
 <a name="unreleased"></a>
 ## [Unreleased]
 
+### Routine
+
+- Update current development version
+
+
+<a name="v0.2.0"></a>
+## [v0.2.0] - 2026-12-17
 ### Bug Fixes
 
 - Retry signature and Rekor lookups in the release workflow
@@ -28,4 +35,5 @@
 - Split Build, Export and Snapshot for the quality gate
 
 
-[Unreleased]: https://github.com/KubeRocketCI/krci-env-daemon/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/KubeRocketCI/krci-env-daemon/compare/v0.2.0...HEAD
+[v0.2.0]: https://github.com/KubeRocketCI/krci-env-daemon/compare/v0.1.0...v0.2.0
